@@ -1,0 +1,35 @@
+.activity-log {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.activity-log h3 {
+  margin: 0 0 1rem 0;
+  color: #667eea;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.activity-log p {
+  margin: 0.5rem 0;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  border-left: 4px solid #667eea;
+  border-radius: 4px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.activity-log p:hover {
+  background: #f3f4f6;
+}
+
+.no-activity {
+  color: #9ca3af;
+  font-style: italic;
+  text-align: center;
+  padding: 2rem;
+}
